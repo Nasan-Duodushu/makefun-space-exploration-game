@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WRECKLIGHT — Salvage Tug SV Kestrel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #05070d; height: 100%; overflow: hidden; }
+  #game { display: block; width: 100vw; height: 100vh; }
+  #status { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<p id="status" role="status">WRECKLIGHT: salvage tug SV Kestrel. Thrust with W, steer with A and D, brake with S. Scan with E, tow with T, dock with D at the waystation.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
